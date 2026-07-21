@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="graduation-flow" name="毕业管理模块流程图">
+    <mxGraphModel dx="1284" dy="804" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a" parent="1" style="whiteSpace=wrap;html=1;" value="筛选符合毕业审核条件的学生" vertex="1">
+          <mxGeometry height="50" width="98" x="199" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="1" style="whiteSpace=wrap;html=1;" value="生成毕业审核记录" vertex="1">
+          <mxGeometry height="27" width="124" x="188" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="论文审核&#xa;是否通过" vertex="1">
+          <mxGeometry height="50" width="99" x="200.5" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-6" edge="1" parent="1" source="d" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="y_PG1ikOITL1AenLlSql-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499" y="219" />
+              <mxPoint x="499" y="604" />
+              <mxPoint x="269" y="604" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d" parent="1" style="whiteSpace=wrap;html=1;" value="驳回，记录未通过原因" vertex="1">
+          <mxGeometry height="38" width="119" x="360" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="其他毕业&#xa;条件是否&#xa;通过" vertex="1">
+          <mxGeometry height="63" width="96.5" x="199.75" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-5" edge="1" parent="1" source="f" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="y_PG1ikOITL1AenLlSql-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="whiteSpace=wrap;html=1;" value="驳回，记录未通过原因" vertex="1">
+          <mxGeometry height="47" width="97" x="383" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="whiteSpace=wrap;html=1;" value="通过，更新学籍状态为毕业，生成毕业证编号，学生管理列表不再显示，归档管理显示该学生" vertex="1">
+          <mxGeometry height="73" width="148" x="176" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-4" edge="1" parent="1" source="h" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="y_PG1ikOITL1AenLlSql-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="h" parent="1" style="whiteSpace=wrap;html=1;" value="学生端的毕业管理显示信息" vertex="1">
+          <mxGeometry height="36" width="114" x="193" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="a" target="b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="b" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="c" target="d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-7" connectable="0" parent="e3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.042" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="c" target="e">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-8" connectable="0" parent="e4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.1857" y="-2" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="e" target="f">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-9" connectable="0" parent="e5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="否" vertex="1">
+          <mxGeometry relative="1" x="-0.2989" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="e" target="g">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-10" connectable="0" parent="e6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.2446" y="-4" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="g" target="h">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-2" edge="1" parent="1" source="y_PG1ikOITL1AenLlSql-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="开始" vertex="1">
+          <mxGeometry height="38" width="53" x="221.5" y="9" as="geometry" />
+        </mxCell>
+        <mxCell id="y_PG1ikOITL1AenLlSql-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="结束" vertex="1">
+          <mxGeometry height="38" width="53" x="223.5" y="572" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
