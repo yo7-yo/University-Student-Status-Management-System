@@ -625,7 +625,19 @@ server {
 - 增加数据库自动备份
 - 将上传文件迁移至对象存储
 
-## 十六、贡献
+## 十六、项目贡献者
+
+本项目由以下三位成员共同完成：
+
+| GitHub 账号 | 身份 |
+| ----------- | ---- |
+| [yo7-yo](https://github.com/yo7-yo) | 项目贡献者 |
+| [xiaoyi8883](https://github.com/xiaoyi8883) | 项目贡献者 |
+| [yuriyy1239-a11y](https://github.com/yuriyy1239-a11y) | 项目贡献者 |
+
+感谢每一位成员在项目设计、开发与完善过程中作出的贡献。
+
+## 十七、贡献指南
 
 欢迎提交 Issue 和 Pull Request。
 
